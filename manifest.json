@@ -1,4 +1,9 @@
 {
-  "version": "1.0.0",
-  "files": []
+  "version": "1.0.1",
+  "files": [
+    {
+      "path": "mods/MouseTweaks-fabric-mc1.21.11-2.30.jar",
+      "sha256": "E6718C6F35F6435294632B68EF8F251FE680BCD5324FFB4943DAA41390C1C3C6"
+    }
+  ]
 }
